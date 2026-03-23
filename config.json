@@ -1,0 +1,8 @@
+{
+    "horario_execucao": "18:15",
+    "pasta_origem": "C:\\Users\\SEU_USUARIO\\SUA_EMPRESA\\CAMINHO\\DA\\PASTA\\ORIGEM",
+    "nome_arquivo_origem": "NOME_DO_ARQUIVO",
+    "pasta_destino": "C:\\Users\\SEU_USUARIO\\SUA_EMPRESA\\CAMINHO\\DO\\BACKUP",
+    "prefixo_backup": "Prefixo_Backup",
+    "max_backups": 7
+}

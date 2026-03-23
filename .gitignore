@@ -1,0 +1,14 @@
+# Logs gerados em execução
+logs/
+
+# Cache Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Configurações locais do editor
+.claude/
